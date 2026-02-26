@@ -1,0 +1,50 @@
+.todo-card {
+  width: 430px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.top-image {
+  position: relative;
+
+  img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .time {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+  }
+}
+
+.add-section {
+  display: flex;
+  padding: 15px;
+  gap: 10px;
+}
+
+.plus {
+  width: 40px;
+  cursor: pointer;
+}.plus-btn {
+  width: 88px;
+  height: 48px;
+  background: rgba(32, 238, 176, 1); 
+  border: none;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.plus-btn img {
+  width: 20px;
+}

@@ -1,0 +1,26 @@
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.trash {
+  width: 20px;
+  cursor: pointer;
+}
+
+.done {
+  opacity: 0.5;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}

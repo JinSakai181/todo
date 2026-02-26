@@ -1,0 +1,29 @@
+.app {
+  height: 100vh;
+  background: #eaeaea;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.title {
+  font-size: 90px;
+  color: #1e73be;
+}
+
+.time p {font-family: Russo One;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.title{font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 96px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(0, 127, 219, 1);
+
+}
